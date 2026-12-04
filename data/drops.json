@@ -1,13 +1,79 @@
 {
   "generator": "stake-bonus-drop-tracker (CodeStats.gg edition)",
   "homepage": "https://codestats.gg",
-  "updated": "2026-12-04T01:19:42+00:00",
+  "updated": "2026-12-04T13:34:46+00:00",
   "totals": {
-    "codes_tracked": 3372,
+    "codes_tracked": 3378,
     "active_now": 0
   },
   "note": "Free dataset from the open-source Stake code drop tracker. For real-time feeds and auto-claiming, visit https://codestats.gg",
   "drops": [
+    {
+      "code": "stakecom7f256lfbe11hb1",
+      "platform": "stake.us",
+      "status": "unverified",
+      "bonus_value": null,
+      "multiplier": null,
+      "source_channel": "codestats2",
+      "message_url": "https://t.me/codestats2/29933",
+      "first_seen": "2026-12-04T13:34:46+00:00",
+      "last_seen": "2026-12-04T13:34:46+00:00"
+    },
+    {
+      "code": "stakecom7f256lfbe11hb1",
+      "platform": "stake.com",
+      "status": "unverified",
+      "bonus_value": null,
+      "multiplier": null,
+      "source_channel": "codestats2",
+      "message_url": "https://t.me/codestats2/29933",
+      "first_seen": "2026-12-04T13:34:46+00:00",
+      "last_seen": "2026-12-04T13:34:46+00:00"
+    },
+    {
+      "code": "stakecomur7w7ol5sli0mt",
+      "platform": "stake.us",
+      "status": "unverified",
+      "bonus_value": null,
+      "multiplier": null,
+      "source_channel": "codestats2",
+      "message_url": "https://t.me/codestats2/29938",
+      "first_seen": "2026-12-04T13:34:46+00:00",
+      "last_seen": "2026-12-04T13:34:46+00:00"
+    },
+    {
+      "code": "stakecomur7w7ol5sli0mt",
+      "platform": "stake.com",
+      "status": "unverified",
+      "bonus_value": null,
+      "multiplier": null,
+      "source_channel": "codestats2",
+      "message_url": "https://t.me/codestats2/29938",
+      "first_seen": "2026-12-04T13:34:46+00:00",
+      "last_seen": "2026-12-04T13:34:46+00:00"
+    },
+    {
+      "code": "stakeusqe25f60djhhfff",
+      "platform": "stake.us",
+      "status": "unverified",
+      "bonus_value": null,
+      "multiplier": null,
+      "source_channel": "codestats2",
+      "message_url": "https://t.me/codestats2/29934",
+      "first_seen": "2026-12-04T13:34:46+00:00",
+      "last_seen": "2026-12-04T13:34:46+00:00"
+    },
+    {
+      "code": "stakeusqe25f60djhhfff",
+      "platform": "stake.com",
+      "status": "unverified",
+      "bonus_value": null,
+      "multiplier": null,
+      "source_channel": "codestats2",
+      "message_url": "https://t.me/codestats2/29934",
+      "first_seen": "2026-12-04T13:34:46+00:00",
+      "last_seen": "2026-12-04T13:34:46+00:00"
+    },
     {
       "code": "stakecomig5ya7jvdpfj4n",
       "platform": "stake.us",
