@@ -6,18 +6,18 @@
 
 | Metric | Value |
 |---|---|
-| Unique codes tracked | **3878** |
+| Unique codes tracked | **3900** |
 | Active right now | **0** |
-| Drops by platform | `stake.us`: 1939, `stake.com`: 1939 |
-| Last scan | 2026-12-19T10:44:34+00:00 — 7 candidates, 0 active |
+| Drops by platform | `stake.us`: 1950, `stake.com`: 1950 |
+| Last scan | 2026-12-19T15:36:52+00:00 — 12 candidates, 0 active |
 
 ## Drop activity by hour (UTC)
 
 | Hour | Drops | |
 |---|---|---|
 | 19:00 | 292 | ████████████████████████ |
+| 15:00 | 256 | ████████████████████████ |
 | 23:00 | 248 | ████████████████████████ |
-| 15:00 | 234 | ████████████████████████ |
 | 17:00 | 226 | ████████████████████████ |
 | 08:00 | 214 | ████████████████████████ |
 | 05:00 | 200 | ████████████████████████ |
@@ -26,7 +26,7 @@
 
 | Channel | Drops |
 |---|---|
-| [`codestats2`](https://t.me/s/codestats2) | 3878 |
+| [`codestats2`](https://t.me/s/codestats2) | 3900 |
 
 ## Drops per day
 
@@ -45,7 +45,7 @@
 | 2026-12-16 | 44 |
 | 2026-12-17 | 34 |
 | 2026-12-18 | 46 |
-| 2026-12-19 | 16 |
+| 2026-12-19 | 38 |
 
 ## Why do Stake bonus drops expire so fast?
 
@@ -56,4 +56,4 @@ users run the [Cloud Claimer](https://codestats.gg/cloud) or the
 [Standard Claimer userscript](https://codestats.gg/autoclaimer),
 which claim the instant a code drops.
 
-_Updated 2026-12-19T10:44:34+00:00_
+_Updated 2026-12-19T15:36:52+00:00_
