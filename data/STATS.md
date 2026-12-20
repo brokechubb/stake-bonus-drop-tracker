@@ -9,7 +9,7 @@
 | Unique codes tracked | **3920** |
 | Active right now | **0** |
 | Drops by platform | `stake.us`: 1960, `stake.com`: 1960 |
-| Last scan | 2026-12-19T22:25:51+00:00 — 14 candidates, 0 active |
+| Last scan | 2026-12-20T01:16:03+00:00 — 9 candidates, 0 active |
 
 ## Drop activity by hour (UTC)
 
@@ -56,4 +56,4 @@ users run the [Cloud Claimer](https://codestats.gg/cloud) or the
 [Standard Claimer userscript](https://codestats.gg/autoclaimer),
 which claim the instant a code drops.
 
-_Updated 2026-12-19T22:25:51+00:00_
+_Updated 2026-12-20T01:16:03+00:00_
